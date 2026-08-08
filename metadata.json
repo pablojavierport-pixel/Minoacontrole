@@ -1,0 +1,8 @@
+{
+  "name": "Minoa-Control",
+  "description": "Minoa-Control - Sistema TPV y Comandas de Gestión Interna Privada para Minoa Café * Bar. Control de mesas, comandero móvil, caja diaria e inventario exclusivo para uso privado del establecimiento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

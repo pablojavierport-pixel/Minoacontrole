@@ -1,0 +1,586 @@
+{
+  "employees": [
+    {
+      "id": "emp-1",
+      "name": "Minoacontrol (Admin)",
+      "role": "admin",
+      "pin": "1234",
+      "active": true,
+      "avatarColor": "bg-indigo-600"
+    },
+    {
+      "id": "emp-2",
+      "name": "Belen Rodriguez",
+      "role": "cajero",
+      "pin": "0812",
+      "assignedSectorIds": [
+        "sec-3"
+      ],
+      "active": true,
+      "avatarColor": "bg-emerald-600"
+    },
+    {
+      "id": "emp-3",
+      "name": "Giuliana Rodriguez",
+      "role": "mesero",
+      "pin": "1111",
+      "assignedSectorIds": [
+        "sec-1",
+        "sec-2",
+        "sec-3",
+        "sec-4"
+      ],
+      "active": true,
+      "avatarColor": "bg-amber-600"
+    },
+    {
+      "id": "emp-4",
+      "name": "Guisela Piazola",
+      "role": "mesero",
+      "pin": "2904",
+      "assignedSectorIds": [
+        "sec-2",
+        "sec-4"
+      ],
+      "active": true,
+      "avatarColor": "bg-rose-600"
+    },
+    {
+      "id": "emp-1786194706427",
+      "name": "Richard Fernando Calderon Subotin",
+      "role": "admin",
+      "pin": "1305",
+      "assignedSectorIds": [
+        "sec-1"
+      ],
+      "active": true,
+      "avatarColor": "bg-amber-600"
+    }
+  ],
+  "sectors": [
+    {
+      "id": "sec-1",
+      "name": "Salón Principal",
+      "code": "SAL",
+      "description": "Mesas interiores con aire acondicionado"
+    },
+    {
+      "id": "sec-2",
+      "name": "Terraza Exterior",
+      "code": "TER",
+      "description": "Mesas al aire libre sobre la peatonal"
+    },
+    {
+      "id": "sec-3",
+      "name": "Barra & Altillo",
+      "code": "BAR",
+      "description": "Banquetas para consumo rápido en barra"
+    },
+    {
+      "id": "sec-4",
+      "name": "Patio Jardín",
+      "code": "PAT",
+      "description": "Sector fumadores y reservados"
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-1",
+      "number": 1,
+      "sectorId": "sec-1",
+      "capacity": 2,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-2",
+      "number": 2,
+      "sectorId": "sec-1",
+      "capacity": 4,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-3",
+      "number": 3,
+      "sectorId": "sec-1",
+      "capacity": 4,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-4",
+      "number": 4,
+      "sectorId": "sec-1",
+      "capacity": 6,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-5",
+      "number": 5,
+      "sectorId": "sec-1",
+      "capacity": 2,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-6",
+      "number": 6,
+      "sectorId": "sec-1",
+      "capacity": 4,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-7",
+      "number": 7,
+      "sectorId": "sec-1",
+      "capacity": 4,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-8",
+      "number": 8,
+      "sectorId": "sec-1",
+      "capacity": 2,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-9",
+      "number": 9,
+      "sectorId": "sec-2",
+      "capacity": 2,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-10",
+      "number": 10,
+      "sectorId": "sec-2",
+      "capacity": 4,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-11",
+      "number": 11,
+      "sectorId": "sec-2",
+      "capacity": 4,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-12",
+      "number": 12,
+      "sectorId": "sec-2",
+      "capacity": 2,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-13",
+      "number": 13,
+      "sectorId": "sec-2",
+      "capacity": 6,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-14",
+      "number": 14,
+      "sectorId": "sec-2",
+      "capacity": 4,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-15",
+      "number": 15,
+      "sectorId": "sec-3",
+      "capacity": 1,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-16",
+      "number": 16,
+      "sectorId": "sec-3",
+      "capacity": 1,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-17",
+      "number": 17,
+      "sectorId": "sec-3",
+      "capacity": 2,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-18",
+      "number": 18,
+      "sectorId": "sec-4",
+      "capacity": 4,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-19",
+      "number": 19,
+      "sectorId": "sec-4",
+      "capacity": 4,
+      "status": "libre"
+    },
+    {
+      "id": "tbl-20",
+      "number": 20,
+      "sectorId": "sec-4",
+      "capacity": 8,
+      "status": "libre"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Cafetería & Infusiones",
+      "icon": "Coffee",
+      "sortOrder": 1,
+      "destination": "barra"
+    },
+    {
+      "id": "cat-2",
+      "name": "Cervezas & Vermut",
+      "icon": "Wine",
+      "sortOrder": 2,
+      "destination": "barra"
+    },
+    {
+      "id": "cat-3",
+      "name": "Tapas y Bocadillos",
+      "icon": "UtensilsCrossed",
+      "sortOrder": 3,
+      "destination": "cocina"
+    },
+    {
+      "id": "cat-5",
+      "name": "Vinos & Copas",
+      "icon": "Wine",
+      "sortOrder": 4,
+      "destination": "barra"
+    },
+    {
+      "id": "cat-6",
+      "name": "Refrescos & Zumos",
+      "icon": "CupSoda",
+      "sortOrder": 5,
+      "destination": "barra"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "code": "CAF-01",
+      "name": "Café Solo / Ristretto",
+      "categoryId": "cat-1",
+      "price": 1.5,
+      "cost": 0.3,
+      "stock": 250,
+      "minStock": 30,
+      "unit": "unidades",
+      "destination": "barra",
+      "available": true,
+      "modifiers": [
+        {
+          "id": "mod-1",
+          "name": "Descafeinado de sobre",
+          "priceDelta": 0
+        },
+        {
+          "id": "mod-2",
+          "name": "Doble carga",
+          "priceDelta": 0.5
+        },
+        {
+          "id": "mod-3",
+          "name": "Con hielo",
+          "priceDelta": 0.2
+        }
+      ]
+    },
+    {
+      "id": "prod-2",
+      "code": "CAF-02",
+      "name": "Café Cortado / Con Leche",
+      "categoryId": "cat-1",
+      "price": 1.8,
+      "cost": 0.35,
+      "stock": 180,
+      "minStock": 25,
+      "unit": "unidades",
+      "destination": "barra",
+      "available": true,
+      "modifiers": [
+        {
+          "id": "mod-1",
+          "name": "Leche de Avena",
+          "priceDelta": 0.3
+        },
+        {
+          "id": "mod-2",
+          "name": "Desnatada",
+          "priceDelta": 0
+        },
+        {
+          "id": "mod-3",
+          "name": "Sacarina",
+          "priceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "prod-3",
+      "code": "CAF-03",
+      "name": "Carajillo Especial (Magno / Baileys)",
+      "categoryId": "cat-1",
+      "price": 2.5,
+      "cost": 0.7,
+      "stock": 90,
+      "minStock": 15,
+      "unit": "unidades",
+      "destination": "barra",
+      "available": true,
+      "modifiers": [
+        {
+          "id": "mod-4",
+          "name": "Quemadito con Canela y Limón",
+          "priceDelta": 0.3
+        },
+        {
+          "id": "mod-5",
+          "name": "Con Baileys",
+          "priceDelta": 0.5
+        }
+      ]
+    },
+    {
+      "id": "prod-4",
+      "code": "CAF-04",
+      "name": "Colacao / Infusión Manzanilla o Menta",
+      "categoryId": "cat-1",
+      "price": 1.8,
+      "cost": 0.25,
+      "stock": 120,
+      "minStock": 20,
+      "unit": "unidades",
+      "destination": "barra",
+      "available": true
+    },
+    {
+      "id": "prod-5",
+      "code": "CER-01",
+      "name": "Caña de Cerveza de Barril",
+      "categoryId": "cat-2",
+      "price": 2.2,
+      "cost": 0.5,
+      "stock": 300,
+      "minStock": 50,
+      "unit": "cañas",
+      "destination": "barra",
+      "available": true,
+      "modifiers": [
+        {
+          "id": "mod-6",
+          "name": "Clara con Limón (Fanta)",
+          "priceDelta": 0.2
+        },
+        {
+          "id": "mod-7",
+          "name": "Clara con Gaseosa (Casera)",
+          "priceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "prod-6",
+      "code": "CER-02",
+      "name": "Doble de Cerveza de Barril",
+      "categoryId": "cat-2",
+      "price": 3.2,
+      "cost": 0.85,
+      "stock": 200,
+      "minStock": 30,
+      "unit": "dobles",
+      "destination": "barra",
+      "available": true
+    },
+    {
+      "id": "prod-7",
+      "code": "CER-03",
+      "name": "Vermut de la Casa con Aceituna y Sifón",
+      "categoryId": "cat-2",
+      "price": 2.8,
+      "cost": 0.6,
+      "stock": 80,
+      "minStock": 15,
+      "unit": "copas",
+      "destination": "barra",
+      "available": true
+    },
+    {
+      "id": "prod-8",
+      "code": "CER-04",
+      "name": "Tercio Cerveza Especial / Sin Alcohol 0,0",
+      "categoryId": "cat-2",
+      "price": 3,
+      "cost": 0.9,
+      "stock": 150,
+      "minStock": 25,
+      "unit": "tercios",
+      "destination": "barra",
+      "available": true
+    },
+    {
+      "id": "prod-9",
+      "code": "TAP-01",
+      "name": "Patatas Bravas con Salsa Casera",
+      "categoryId": "cat-3",
+      "price": 5.5,
+      "cost": 1.2,
+      "stock": 45,
+      "minStock": 10,
+      "unit": "raciones",
+      "destination": "cocina",
+      "available": true,
+      "modifiers": [
+        {
+          "id": "mod-8",
+          "name": "Con Alioli Extra",
+          "priceDelta": 0.5
+        },
+        {
+          "id": "mod-9",
+          "name": "Salsa Muy Picante",
+          "priceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "prod-10",
+      "code": "TAP-02",
+      "name": "Pincho de Tortilla Española de Patatas",
+      "categoryId": "cat-3",
+      "price": 3.8,
+      "cost": 0.9,
+      "stock": 30,
+      "minStock": 8,
+      "unit": "pinchos",
+      "destination": "cocina",
+      "available": true,
+      "modifiers": [
+        {
+          "id": "mod-10",
+          "name": "Con Cebolla",
+          "priceDelta": 0
+        },
+        {
+          "id": "mod-11",
+          "name": "Calentita en Plancha",
+          "priceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "prod-11",
+      "code": "TAP-03",
+      "name": "Croquetas Caseras de Jamón Ibérico (6 ud)",
+      "categoryId": "cat-3",
+      "price": 8.5,
+      "cost": 2.1,
+      "stock": 25,
+      "minStock": 6,
+      "unit": "raciones",
+      "destination": "cocina",
+      "available": true
+    },
+    {
+      "id": "prod-12",
+      "code": "TAP-04",
+      "name": "Tabla de Queso Manchego y Jamón Ibérico",
+      "categoryId": "cat-3",
+      "price": 14,
+      "cost": 4.8,
+      "stock": 18,
+      "minStock": 5,
+      "unit": "tablas",
+      "destination": "cocina",
+      "available": true
+    },
+    {
+      "id": "prod-13",
+      "code": "BOC-01",
+      "name": "Tostada de Tomate Rallado, Aceite y Jamón",
+      "categoryId": "cat-3",
+      "price": 3.5,
+      "cost": 0.8,
+      "stock": 60,
+      "minStock": 15,
+      "unit": "unidades",
+      "destination": "barra",
+      "available": true,
+      "modifiers": [
+        {
+          "id": "mod-12",
+          "name": "Pan de Masa Madre",
+          "priceDelta": 0.4
+        },
+        {
+          "id": "mod-13",
+          "name": "Con Ajo Restregado",
+          "priceDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "prod-14",
+      "code": "BOC-02",
+      "name": "Bocadillo de Calamares con Alioli",
+      "categoryId": "cat-3",
+      "price": 6.5,
+      "cost": 1.8,
+      "stock": 22,
+      "minStock": 5,
+      "unit": "unidades",
+      "destination": "cocina",
+      "available": true
+    },
+    {
+      "id": "prod-15",
+      "code": "VIN-01",
+      "name": "Copa de Vino Tinto D.O. Rioja / Ribera",
+      "categoryId": "cat-5",
+      "price": 3.2,
+      "cost": 0.9,
+      "stock": 90,
+      "minStock": 15,
+      "unit": "copas",
+      "destination": "barra",
+      "available": true
+    },
+    {
+      "id": "prod-16",
+      "code": "REF-01",
+      "name": "Coca-Cola / Fanta 330ml Glass Bottle",
+      "categoryId": "cat-6",
+      "price": 2.5,
+      "cost": 0.7,
+      "stock": 140,
+      "minStock": 30,
+      "unit": "unidades",
+      "destination": "barra",
+      "available": true
+    },
+    {
+      "id": "prod-17",
+      "code": "REF-02",
+      "name": "Zumo de Naranja Natural Recién Exprimido",
+      "categoryId": "cat-6",
+      "price": 3.2,
+      "cost": 0.8,
+      "stock": 40,
+      "minStock": 10,
+      "unit": "unidades",
+      "destination": "barra",
+      "available": true
+    }
+  ],
+  "orders": [],
+  "shifts": [],
+  "cashMovements": [],
+  "dailyClosures": []
+}
